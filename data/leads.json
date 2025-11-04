@@ -1,0 +1,16 @@
+[
+  {
+    "name": "luiz",
+    "company": "empresa",
+    "email": "email@email",
+    "stage": "contatado",
+    "created": "2025-11-03"
+  },
+  {
+    "name": "abc",
+    "company": "fiap",
+    "email": "abc@gmail",
+    "stage": "proposta feita",
+    "created": "2025-11-03"
+  }
+]
